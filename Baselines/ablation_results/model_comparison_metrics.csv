@@ -1,0 +1,4 @@
+MAE_days,RMSE_days,Mean_Prediction_Error_days,Experiment
+16.0,19.276929216034386,-6.4,LSTM_full
+17.4,19.23018460649819,-3.0,LSTM_no_fuzzy
+34.6,40.637421178022606,-34.6,LSTM_no_gaussian_binary_target

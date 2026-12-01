@@ -1,0 +1,5 @@
+Experiment,MAE_days,RMSE_days,Mean_Prediction_Error_days
+Climatological_mean_1981_2019,20.6,21.517434791350013,0.2
+LSTM_full,16.0,19.276929216034386,-6.4
+LSTM_no_fuzzy,17.4,19.23018460649819,-3.0
+LSTM_no_gaussian_binary_target,34.6,40.637421178022606,-34.6
